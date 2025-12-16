@@ -1,0 +1,19 @@
+<p>typescripts works!</p>
+
+<button (click)="printname()">Print Name</button>
+<button (click)="printarray()">Print array</button>
+<button (click)="printnam()">Names</button>
+
+<button (click)="addition(3,7)">Addition</button>
+<button (click)="printobj()">Print custom object</button>
+<button (click)="printArrayObject()">Print Object Array</button>
+
+<hr>
+<h4>DATA BINDING</h4>
+<h3>{{sname}}</h3>
+<hr>
+<button (click)="printsname('nikita')" [style.background-color]="bgcolor">Event Binding</button>
+<hr>
+<h4>TWO WAY DATABINDING</h4>
+<input type="text" [(ngModel)]="sname">
+

@@ -1,0 +1,7 @@
+<p>parent works!</p>
+
+<input type="text" [(ngModel)]="name">
+{{name}}
+{{fname}}
+<hr>
+<app-child [cname]="name" (fathername)="getmsg($event)"></app-child>

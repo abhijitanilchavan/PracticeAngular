@@ -1,0 +1,25 @@
+<p>directives works!</p>
+<h4>FOR</h4>
+
+<div *ngFor="let a of arr,index as b">
+
+<h4>index of {{b}} is{{a}}</h4>
+</div>
+<input type="number" placeholder="Enter age to check voting" [(ngModel)]="age">
+
+<div *ngIf="age>18; else abc">You Are eligible {{age}}</div>
+    <ng-template #abc>You are not{{age}}</ng-template>
+<hr>
+    <h4>CHATBOAT</h4>
+    <hr>
+
+
+    <input type="text" [(ngModel)]="msg">
+    <div [ngSwitch]="msg">
+        <h3 *ngSwitchCase="'hi'">Hiee Good mornig !</h3>
+        <h3 *ngSwitchCase="'how are u'">i am Fine Nd u</h3>
+        
+        <h3 *ngSwitchDefault>NO BLOCK MATCHED</h3>
+
+    </div>
+
